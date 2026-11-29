@@ -1,0 +1,7 @@
+.agent/
+00_immutable/
+01_drafts/
+02_reviews/
+__pycache__/
+.venv/
+.DS_Store
